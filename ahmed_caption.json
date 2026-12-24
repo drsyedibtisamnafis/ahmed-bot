@@ -1,0 +1,265 @@
+{
+ "default_topic": "reflection",
+ "topics": {
+  "cosmos": {
+   "keywords": [],
+   "seo": "the universe in the Quran",
+   "tags": [
+    "#universe",
+    "#astronomy",
+    "#cosmos",
+    "#space"
+   ],
+   "hooks": [
+    "A Quran verse about the universe 🌌",
+    "Look up tonight after reading this ✨",
+    "The Quran and the cosmos 🌙"
+   ]
+  },
+  "water": {
+   "keywords": [],
+   "seo": "water and the oceans in the Quran",
+   "tags": [
+    "#ocean",
+    "#water",
+    "#oceanography",
+    "#natureisasign"
+   ],
+   "hooks": [
+    "The Quran on water and the deep sea 🌊",
+    "Every living thing is made from water 💧",
+    "Reflect on this verse about the sea 🌊"
+   ]
+  },
+  "sky_weather": {
+   "keywords": [],
+   "seo": "rain, wind and clouds in the Quran",
+   "tags": [
+    "#rain",
+    "#clouds",
+    "#weather",
+    "#meteorology"
+   ],
+   "hooks": [
+    "How rain forms, and what the Quran says 🌧️",
+    "Next time it rains, remember this ☁️",
+    "A verse about clouds and rain 🌦️"
+   ]
+  },
+  "earth": {
+   "keywords": [],
+   "seo": "the earth and mountains in the Quran",
+   "tags": [
+    "#geology",
+    "#mountains",
+    "#earthscience",
+    "#planetearth"
+   ],
+   "hooks": [
+    "The Quran, mountains and the earth ⛰️",
+    "A verse every geology lover should read 🌍",
+    "Reflect on the earth beneath your feet 🌍"
+   ]
+  },
+  "animals": {
+   "keywords": [],
+   "seo": "animals and nature in the Quran",
+   "tags": [
+    "#animals",
+    "#biology",
+    "#wildlife",
+    "#natureisasign"
+   ],
+   "hooks": [
+    "What the Quran says about animals 🐝",
+    "Small creatures, big signs 🐜",
+    "A Quran verse about the animal world 🕊️"
+   ]
+  },
+  "knowledge": {
+   "keywords": [],
+   "seo": "seeking knowledge in Islam",
+   "tags": [
+    "#seekknowledge",
+    "#knowledge",
+    "#learning",
+    "#iqra"
+   ],
+   "hooks": [
+    "Islam's first word was: Read 📖",
+    "Why Muslims love seeking knowledge 📚",
+    "A reminder for every student 📖"
+   ]
+  },
+  "human": {
+   "keywords": [],
+   "seo": "human diversity in the Quran",
+   "tags": [
+    "#humanity",
+    "#diversity",
+    "#unity",
+    "#onehumanity"
+   ],
+   "hooks": [
+    "What the Quran says about our differences 🤍",
+    "One humanity, many colours 🌍",
+    "Read this before you judge anyone 🤍"
+   ]
+  },
+  "reflection": {
+   "keywords": [],
+   "seo": "reflecting on creation",
+   "tags": [
+    "#reflection",
+    "#tafakkur",
+    "#signsofallah",
+    "#creation"
+   ],
+   "hooks": [
+    "Pause and reflect on this verse 🌅",
+    "Signs for those who think ✨",
+    "A verse that makes you think 🤍"
+   ]
+  },
+  "light_time": {
+   "keywords": [],
+   "seo": "the sun, moon and time in the Quran",
+   "tags": [
+    "#moon",
+    "#moonsighting",
+    "#islamiccalendar",
+    "#astronomy"
+   ],
+   "hooks": [
+    "The sun, the moon and the Quran 🌙",
+    "Why the Islamic calendar follows the moon 🌙",
+    "A verse about light and time ☀️"
+   ]
+  },
+  "method": {
+   "keywords": [],
+   "seo": "the scientific method",
+   "tags": [
+    "#scientificmethod",
+    "#criticalthinking",
+    "#science",
+    "#truth"
+   ],
+   "hooks": [
+    "A Muslim scientist on finding the truth 🔬",
+    "1,000 years ago, he taught us to question 🔍",
+    "The scientific method, from a Muslim scholar 🔬"
+   ]
+  },
+  "faith_reason": {
+   "keywords": [],
+   "seo": "faith and reason in Islam",
+   "tags": [
+    "#faithandreason",
+    "#philosophy",
+    "#islamicphilosophy",
+    "#truth"
+   ],
+   "hooks": [
+    "Faith and science are not enemies 🤝",
+    "A Muslim philosopher on faith and reason 💡",
+    "Can faith and science agree? Read this 💡"
+   ]
+  },
+  "medicine": {
+   "keywords": [],
+   "seo": "medicine in the Islamic Golden Age",
+   "tags": [
+    "#historyofmedicine",
+    "#medicine",
+    "#health",
+    "#avicenna"
+   ],
+   "hooks": [
+    "The doctor whose book was taught for 600 years 🩺",
+    "Medicine from the Islamic Golden Age 🩺",
+    "A 1,000-year-old lesson on health 🌿"
+   ]
+  },
+  "maths": {
+   "keywords": [],
+   "seo": "mathematics in the Islamic Golden Age",
+   "tags": [
+    "#mathematics",
+    "#algebra",
+    "#maths",
+    "#mathhistory"
+   ],
+   "hooks": [
+    "The man behind the word algorithm 🔢",
+    "Where algebra really comes from ➗",
+    "A Muslim mathematician you should know 🔢"
+   ]
+  },
+  "history": {
+   "keywords": [],
+   "seo": "lessons from history",
+   "tags": [
+    "#history",
+    "#sociology",
+    "#historylessons",
+    "#wisdom"
+   ],
+   "hooks": [
+    "A 600-year-old lesson we still need 📜",
+    "History repeats; here's why 📜",
+    "The father of sociology said this 📜"
+   ]
+  }
+ },
+ "niche_tags": [
+  "#islamandscience",
+  "#quran",
+  "#islam",
+  "#quranverses",
+  "#quranreflection"
+ ],
+ "kinds": {
+  "verse": {
+   "niche_tags": [
+    "#islamandscience",
+    "#quran",
+    "#quranverses",
+    "#quranreflection",
+    "#islam"
+   ],
+   "seo_templates": [
+    "Quran reflection on {seo}: {author}, explained simply with faith and science over a calm {scene} scene.",
+    "Islam and science: a short reflection on {author} about {seo}, with peaceful {scene} visuals.",
+    "Daily Quran verse with meaning: {author} on {seo}. Faith, nature and science in one minute."
+   ]
+  },
+  "scientist": {
+   "niche_tags": [
+    "#muslimscientists",
+    "#islamicgoldenage",
+    "#historyofscience",
+    "#islamandscience",
+    "#muslimheritage"
+   ],
+   "seo_templates": [
+    "Muslim scientists of the Islamic Golden Age: {author}, {who}, on {seo}. Faith and reason, explained in one minute.",
+    "Islamic Golden Age wisdom: a quote by {author} about {seo}, with the story behind it.",
+    "History of science: {author} ({who}) on {seo}, explained simply over a calm {scene} scene."
+   ],
+   "hooks": [
+    "A Muslim scientist you should know 🔭",
+    "Islamic Golden Age wisdom 📜"
+   ]
+  }
+ },
+ "ctas": [
+  "📌 Save this to reflect on later.",
+  "💬 What did this make you think about? I'd love to read it."
+ ],
+ "follows": [
+  "Follow Ahmed Aziz for daily Islam & science reflections 🌙",
+  "Follow for a Quran verse or a Muslim scientist every day ✨",
+  "Follow for faith, nature and science, twice a day 🔭"
+ ]
+}
