@@ -1,21 +1,23 @@
 {
   "posted": [
-    "07e1f7bda060437f"
+    "07e1f7bda060437f",
+    "ec158cc3e82019ca"
   ],
   "used_bg": [
-    "mixkit:26112"
+    "mixkit:26112",
+    "mixkit:3395"
   ],
-  "last_bg": "mixkit:26112",
+  "last_bg": "mixkit:3395",
   "last_run": {
-    "at": "2026-12-24T07:00:58+00:00",
+    "at": "2026-12-24T14:30:00+00:00",
     "facebook": "ok",
     "instagram_direct": "Meta API error 400: None (code None, subcode None)",
     "instagram": "ok"
   },
-  "last_kind": "verse",
-  "last_post_at": "2026-12-24T07:03:47+00:00",
+  "last_kind": "scientist",
+  "last_post_at": "2026-12-24T14:31:40+00:00",
   "last_story": {
-    "at": "2026-12-24T07:03:47+00:00",
+    "at": "2026-12-24T14:31:40+00:00",
     "facebook": "ok",
     "instagram": "ok"
   },
