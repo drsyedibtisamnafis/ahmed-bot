@@ -61,13 +61,14 @@ reel:
     backdrop_blur: 0.006       # soft blur of the photo behind him (0 = sharp)
     backdrop_ids: [10, 11, 17, 28, 37, 54, 56, 82, 106, 110, 128, 152, 165, 189, 206, 213, 223, 235]   # free Unsplash photos (picsum.photos ids)          # gentle hand-held phone feel for the whole circle
     hands: false               # hand gestures off (user: "remove hand")
-    badge: "cutout"            # cutout = no circle: Ahmed is cut out and stands in the video scene | circle = round badge
+    badge: "circle"            # round talking circle (like Zoya) - user choice 12-28
+    ring_style: "orbit"             # glowing arc circling around him
     cutout_height: 760         # cutout mode: how tall he is in the video (pixels, from the bottom edge up)
     cutout_head_room: 0.75     # cutout mode: space kept above his kufi (x face height)
     blend_strength: 1.0        # cutout mode: how much his light/colour adapts to each background (0 = not at all)
     size: 380                  # circle size in pixels
     top_y: 1190                # distance of the circle from the top of the video
-    face_zoom: 2.9             # bigger = more of the head/hijab in the circle (2.9 = head + shoulders + photo behind)
+    face_zoom: 3.4             # bigger = more of the head/hijab in the circle (2.9 = head + shoulders + photo behind)
     face_center: 0.6           # where his face sits in the circle (bigger = face higher, more shoulders)
   voice:                     # free AI voice-over (Kokoro, Apache-2.0 — commercial use OK)
     enabled: true
