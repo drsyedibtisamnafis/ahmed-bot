@@ -9,7 +9,8 @@
     "5a1380f54eed31d3",
     "6f790a92c59004a0",
     "1d82a99e609b905a",
-    "2655de98fc6e39b3"
+    "2655de98fc6e39b3",
+    "2a95aa3c23c3f654"
   ],
   "used_bg": [
     "mixkit:26112",
@@ -21,18 +22,20 @@
     "mixkit:28816",
     "mixkit:44372",
     "mixkit:2408",
-    "mixkit:100202"
+    "mixkit:100202",
+    "mixkit:41378"
   ],
-  "last_bg": "mixkit:100202",
+  "last_bg": "mixkit:41378",
   "last_run": {
-    "at": "2026-12-28T14:30:00+00:00",
+    "at": "2026-12-29T03:30:00+00:00",
     "facebook": "ok",
+    "instagram_direct": "Meta API error 400: None (code None, subcode None)",
     "instagram": "ok"
   },
-  "last_kind": "scientist",
-  "last_post_at": "2026-12-28T14:30:51+00:00",
+  "last_kind": "verse",
+  "last_post_at": "2026-12-29T03:32:12+00:00",
   "last_story": {
-    "at": "2026-12-28T14:30:51+00:00",
+    "at": "2026-12-29T03:32:12+00:00",
     "facebook": "ok",
     "instagram": "ok"
   },
